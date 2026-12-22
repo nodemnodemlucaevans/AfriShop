@@ -4,3 +4,8 @@ header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10
 header a { color: white; text-decoration: none; }
 .logo { font-size: 1.5rem; font-weight: bold; }
 nav { display: flex; gap: 16px; align-items: center; }
+html { scroll-behavior: smooth; }
+body { background: #f9f8f4; color: #333; }
+#accueil { background: #e9e0cd; text-align: center; padding: 36px 16px; }
+h1, h2 { color: #244c3a; }
+.bouton { display: inline-block; background: #244c3a; color: white; padding: 12px 20px; border-radius: 6px; text-decoration: none; }
