@@ -13,3 +13,5 @@ h1, h2 { color: #244c3a; }
 .cartes { display: flex; gap: 16px; }
 .carte { flex: 1; min-width: 220px; background: white; border: 1px solid #ddd; border-radius: 8px; padding: 10px; }
 .carte img { width: 100%; }
+#contact { text-align: center; padding: 16px; }
+footer { background: #244c3a; color: white; text-align: center; padding: 16px; }
