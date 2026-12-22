@@ -9,3 +9,7 @@ body { background: #f9f8f4; color: #333; }
 #accueil { background: #e9e0cd; text-align: center; padding: 36px 16px; }
 h1, h2 { color: #244c3a; }
 .bouton { display: inline-block; background: #244c3a; color: white; padding: 12px 20px; border-radius: 6px; text-decoration: none; }
+#produits { text-align: center; padding: 16px; }
+.cartes { display: flex; gap: 16px; }
+.carte { flex: 1; min-width: 220px; background: white; border: 1px solid #ddd; border-radius: 8px; padding: 10px; }
+.carte img { width: 100%; }
